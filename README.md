@@ -32,7 +32,7 @@
 
 Для кодирования `fuel`, `seller_type`, `transmission`, `owner` и `seats` использовали `OneHotEncoder`.
 
-Собрали пайплайн из трех этапов:
+Собрали пайплайн из трех этапов: https://hse-machine-learning-course-dabocharov.streamlit.app/
 
 1. `ColumnTransformer` - кодирование категориальных признаков, числовые признаки оставляем без изменений.
 2. `StandardScaler` - стандартизация всех полученных признаков.
